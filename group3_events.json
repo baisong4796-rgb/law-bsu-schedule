@@ -1862,7 +1862,7 @@
     "date": "2026-12-08",
     "start": "12:40",
     "end": "14:00",
-    "text": "Международно-правовая охрана интеллектуальной собственности (семинар) лектор Шевандо Андрей (аудитория 202 ) / International Protection of Intellectual Property Rights (seminar)  Lecturer Shevando Andrey (room 202)",
+    "text": "Международно-правовая охрана интеллектуальной собственности (семинар) лектор Шевандо Андрей (аудитория 202) / International Protection of Intellectual Property Rights (seminar)  Lecturer Shevando Andrey (room 202)",
     "summary_en": "International Protection of Intellectual Property Rights",
     "room": "202",
     "sheet": "07.12-12.12",
@@ -1885,6 +1885,19 @@
     "type_zh": "讲座"
   },
   {
+    "date": "2026-12-09",
+    "start": "14:10",
+    "end": "15:30",
+    "text": "Международно-правовая охрана интеллектуальной собственности (семинар) лектор Шевандо Андрей (аудитория 316) / International Protection of Intellectual Property Rights (seminar)  Lecturer Shevando Andrey (room 316)",
+    "summary_en": "International Protection of Intellectual Property Rights",
+    "room": "316",
+    "sheet": "07.12-12.12",
+    "summary_zh": "知识产权的国际保护",
+    "lecturer": "Shevando Andrey",
+    "teacher_display": "Shevando Andrey",
+    "type_zh": "研讨课"
+  },
+  {
     "date": "2026-12-10",
     "start": "17:20",
     "end": "18:40",
@@ -1895,19 +1908,6 @@
     "summary_zh": "合同法与法律文书起草",
     "lecturer": "Lazarchuk Elena",
     "teacher_display": "拉扎尔丘克·叶莲娜 (Lazarchuk Elena)",
-    "type_zh": "研讨课"
-  },
-  {
-    "date": "2026-12-10",
-    "start": "18:50",
-    "end": "20:10",
-    "text": "Международно-правовая охрана интеллектуальной собственности (семинар) лектор Шевандо Андрей (аудитория 309 ) / International Protection of Intellectual Property Rights (seminar)  Lecturer Shevando Andrey (room 309)",
-    "summary_en": "International Protection of Intellectual Property Rights",
-    "room": "309",
-    "sheet": "07.12-12.12",
-    "summary_zh": "知识产权的国际保护",
-    "lecturer": "Shevando Andrey",
-    "teacher_display": "Shevando Andrey",
     "type_zh": "研讨课"
   },
   {
