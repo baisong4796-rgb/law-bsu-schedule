@@ -1899,6 +1899,19 @@
   },
   {
     "date": "2026-12-10",
+    "start": "17:20",
+    "end": "18:40",
+    "text": "Договорное право и составление юридических документов (семинар) лектор Лазарчук Елена (аудитория 309 ) / Contract Law and Legal Drafting (seminar) Lecturer Lazarchuk   Elena   (classroom 309 )",
+    "summary_en": "Contract Law and Legal Drafting",
+    "room": "309",
+    "sheet": "07.12-12.12",
+    "summary_zh": "合同法与法律文书起草",
+    "lecturer": "Lazarchuk Elena",
+    "teacher_display": "拉扎尔丘克·叶莲娜 (Lazarchuk Elena)",
+    "type_zh": "研讨课"
+  },
+  {
+    "date": "2026-12-10",
     "start": "18:50",
     "end": "20:10",
     "text": "Международно-правовая охрана интеллектуальной собственности (семинар) лектор Шевандо Андрей (аудитория 309 ) / International Protection of Intellectual Property Rights (seminar)  Lecturer Shevando Andrey (room 309)",
@@ -1908,19 +1921,6 @@
     "summary_zh": "知识产权的国际保护",
     "lecturer": "Shevando Andrey",
     "teacher_display": "Shevando Andrey",
-    "type_zh": "研讨课"
-  },
-  {
-    "date": "2026-12-10",
-    "start": "20:20",
-    "end": "21:40",
-    "text": "Договорное право и составление юридических документов (семинар) лектор Лазарчук Елена (аудитория 309 ) / Contract Law and Legal Drafting (seminar) Lecturer Lazarchuk   Elena   (classroom 309 )",
-    "summary_en": "Contract Law and Legal Drafting",
-    "room": "309",
-    "sheet": "07.12-12.12",
-    "summary_zh": "合同法与法律文书起草",
-    "lecturer": "Lazarchuk Elena",
-    "teacher_display": "拉扎尔丘克·叶莲娜 (Lazarchuk Elena)",
     "type_zh": "研讨课"
   },
   {
